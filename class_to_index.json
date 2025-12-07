@@ -1,0 +1,6 @@
+{
+    "Cataract": 0,
+    "Glaucoma": 1,
+    "Normal": 2,
+    "Retina_Disease": 3
+}
